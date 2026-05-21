@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Relatório V4</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wdth,wght@75..100,500;75..100,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./tokens-relatorios-v4.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-mark">
+        <img src="./assets/v4-company-logo-branca-oficial.svg" alt="V4 Company">
+      </span>
+      Nome do relatório
+    </div>
+    <nav class="nav-pills">
+      <a href="#geral">Geral</a>
+      <a href="#depara">De-Para</a>
+      <a href="#pendencias">Pendências</a>
+      <a href="#metodo">Método</a>
+    </nav>
+  </header>
+
+  <main class="report-shell">
+    <section class="hero" id="geral">
+      <div class="hero-card hero-watermark" data-watermark="V4">
+        <div class="eyebrow">Contexto · Data</div>
+        <h1>Escreva aqui a conclusão executiva, não apenas o tema.</h1>
+        <p>Use este espaço para explicar em uma frase o que mudou, qual risco existe ou qual decisão precisa ser tomada.</p>
+      </div>
+
+      <aside class="verdict glass">
+        <div>
+          <div class="eyebrow">Veredito executivo</div>
+          <strong>+8</strong>
+          <span>Explique o número principal com contexto suficiente para orientar a ação.</span>
+        </div>
+        <div class="pill">Status: atenção</div>
+      </aside>
+    </section>
+
+    <div class="cards">
+      <div class="metric">
+        <div class="metric-label">Métrica principal</div>
+        <div class="metric-number">42</div>
+        <small>Leitura curta do número.</small>
+      </div>
+      <div class="metric">
+        <div class="metric-label">Pendência</div>
+        <div class="metric-number danger">18</div>
+        <small>Use danger para gap real.</small>
+      </div>
+      <div class="metric">
+        <div class="metric-label">Avanço</div>
+        <div class="metric-number safe">+12</div>
+        <small>Use safe para melhora real.</small>
+      </div>
+      <div class="metric">
+        <div class="metric-label">Base</div>
+        <div class="metric-number">66</div>
+        <small>Contexto da amostra.</small>
+      </div>
+    </div>
+
+    <section class="callout">
+      <div class="eyebrow">Mensagem para gestão</div>
+      <h2>Aqui entra o insight que precisa virar ação.</h2>
+      <p>Escreva de forma direta: o que está acontecendo, por que importa e qual comportamento precisa mudar.</p>
+    </section>
+
+    <section id="depara">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">De-para</div>
+          <h2>O placar antes e depois.</h2>
+        </div>
+        <p>Explique o recorte e evite deixar o leitor interpretar sozinho.</p>
+      </div>
+
+      <div class="table-card">
+        <table>
+          <thead>
+            <tr>
+              <th>Indicador</th>
+              <th>Antes</th>
+              <th>Agora</th>
+              <th>Leitura</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Exemplo</td>
+              <td>10</td>
+              <td class="delta-up">18</td>
+              <td class="muted">Avanço real, mas ainda insuficiente.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="pendencias">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">Pendências</div>
+          <h2>Onde a cobrança precisa acontecer.</h2>
+        </div>
+        <p>Use toggle lists para listas longas por coordenação, responsável ou dimensão.</p>
+      </div>
+
+      <details open>
+        <summary>Coordenação · 3 pendências</summary>
+        <div class="list">
+          <div class="item"><span>Projeto exemplo 1</span><span class="tag bad">Crítico</span></div>
+          <div class="item"><span>Projeto exemplo 2</span><span class="tag">Em follow-up</span></div>
+          <div class="item"><span>Projeto exemplo 3</span><span class="tag good">Resolvido</span></div>
+        </div>
+      </details>
+    </section>
+
+    <section id="metodo">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">Método</div>
+          <h2>Como essa leitura foi feita.</h2>
+        </div>
+      </div>
+
+      <div class="table-card">
+        <table>
+          <tbody>
+            <tr>
+              <td>Fonte</td>
+              <td class="muted">Descreva a fonte, recorte, data e limitações.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

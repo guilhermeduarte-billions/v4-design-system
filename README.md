@@ -1,12 +1,22 @@
-# Design System V4 para Relatórios
+# ID Visual V4 para Relatórios e Experiências
 
-Este guia documenta a identidade visual base para relatórios executivos em HTML da V4/Colli & Co.
+Esta pasta é a biblioteca de identidade visual da V4/Colli & Co dentro do Brain.
 
-## Como usar
+Ela existe para resolver uma escolha recorrente:
 
-1. Copie `template-relatorio-v4.html` para o novo relatório.
-2. Mantenha `tokens-relatorios-v4.css` e a pasta `assets/` no mesmo diretório do HTML.
-3. Troque textos, métricas, tabelas e listas mantendo a estrutura visual.
+- **Relatório HTML estático:** use o preset `html-estatico`.
+- **Experiência TypeScript/Vite interativa:** use o preset `typescript-vite`.
+
+## Como Escolher
+
+| Necessidade | Use | Quando aplicar |
+|---|---|---|
+| Relatório executivo simples, arquivo único, fácil de publicar ou abrir | [`variantes/html-estatico`](./variantes/html-estatico/README.md) | Auditorias, reports, diagnósticos, documentos com tabelas e cards |
+| Página rica com interação, sorteio, simulador, componentes em TS ou múltiplas rotas | [`variantes/typescript-vite`](./variantes/typescript-vite/README.md) | Weeklies, dinâmicas, dashboards vivos, apresentações web |
+
+## Preset Atual — HTML Estático
+
+O preset histórico desta pasta é o **Red Command Center**, documentado abaixo. Ele nasceu no relatório de progresso NPS Billions e segue sendo a base para novos relatórios executivos em HTML puro.
 
 Referência viva:
 
@@ -15,10 +25,6 @@ Referência viva:
 Fonte oficial da marca:
 
 [Brandbook V4 Company · Logo](https://brand.v4company.com/identidade-visual/logo)
-
-## Aviso de marca
-
-Logotipos, símbolos e demais elementos de marca pertencem à V4 Company. Este repositório é uma referência visual de trabalho para criação de relatórios e não substitui o brandbook oficial.
 
 ## Conceito
 
@@ -184,15 +190,17 @@ Formato ideal:
 
 ## Linguagem
 
-O texto deve ser executivo e levemente incisivo.
+O texto deve ser executivo, específico e ancorado no objeto da análise.
+
+A primeira dobra pode trazer uma leitura forte, mas o título não precisa fingir uma conclusão dramática quando o entregável é, antes de tudo, uma análise. Prefira nomear claramente o recorte, a fonte e o tipo de leitura. A conclusão aparece no subtítulo, callout, cards e seções.
 
 Prefira:
 
-- “O esforço ainda não virou rotina.”
-- “Onde a cobrança ainda precisa acontecer.”
-- “O placar mudou pouco.”
-- “Quem efetivamente avançou.”
-- “O risco está concentrado em poucos blocos.”
+- “Análise de Healthscore — Billions.”
+- “Auditoria de Progresso NPS — Maio/2026.”
+- “Leitura operacional da Weekly — Coordenações.”
+- “Diagnóstico de pendências Ekyte por dupla.”
+- “Score operacional e risco de receita por coordenação.”
 
 Evite:
 
@@ -200,6 +208,15 @@ Evite:
 - “Visão geral dos dados.”
 - “Relatório mensal.”
 - “Análise detalhada.”
+- Títulos genéricos que não dizem qual base, período ou recorte está sendo analisado.
+
+Exemplos bons de apoio, quando houver leitura clara:
+
+- “O esforço ainda não virou rotina.”
+- “Onde a cobrança ainda precisa acontecer.”
+- “O placar mudou pouco.”
+- “Quem efetivamente avançou.”
+- “O risco está concentrado em poucos blocos.”
 
 ## Regras de Uso
 
@@ -215,4 +232,7 @@ Evite:
 
 - [tokens-relatorios-v4.css](./tokens-relatorios-v4.css): tokens e classes base reutilizáveis.
 - [template-relatorio-v4.html](./template-relatorio-v4.html): template HTML inicial para novos relatórios.
-- [assets/](./assets): logotipos e símbolos usados pelo template.
+- [template-typescript-vite](./template-typescript-vite/): template inicial para experiências TypeScript/Vite.
+- [variantes/html-estatico](./variantes/html-estatico/README.md): instruções de uso do preset HTML.
+- [variantes/typescript-vite](./variantes/typescript-vite/README.md): instruções de uso do preset TypeScript/Vite inspirado na Weekly TOC.
+- [AGENTS.md](./AGENTS.md): regra operacional para agentes escolherem o preset correto.

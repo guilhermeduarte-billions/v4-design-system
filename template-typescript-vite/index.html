@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Experiência interativa V4/Colli & Co em TypeScript."
+    />
+    <title>Experiência V4 · TypeScript</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./src/styles.css" />
+    <script type="module" src="./src/main.ts"></script>
+  </head>
+  <body>
+    <canvas id="ambient-canvas" aria-hidden="true"></canvas>
+    <main>
+      <nav class="topbar" aria-label="Navegação principal">
+        <a class="brand" href="#topo" aria-label="Voltar ao topo">
+          <img src="./src/assets/v4-company-logo-branca-oficial.svg" alt="V4 Company" />
+          <span>Colli &amp; Co</span>
+        </a>
+        <div class="nav-links">
+          <a href="#analise">Análise</a>
+          <a href="#dados">Dados</a>
+          <a href="#acoes">Ações</a>
+        </div>
+      </nav>
+
+      <section id="topo" class="hero">
+        <div class="mesh"></div>
+        <div class="hero-lines"></div>
+        <div class="hero-inner">
+          <div class="hero-copy reveal">
+            <p class="eyebrow">base · período · recorte</p>
+            <h1>Análise de [tema] — [área].</h1>
+            <p class="lead">
+              Use este espaço para a leitura principal: o que os dados mostram,
+              por que importa e qual decisão fica mais clara depois da análise.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-sun" href="#analise">Ver leitura</a>
+              <a class="btn btn-ghost" href="#dados">Ver dados</a>
+            </div>
+          </div>
+
+          <aside class="hero-panel glass-card reveal" aria-label="Resumo">
+            <div class="panel-kicker">leitura principal</div>
+            <p>Troque este bloco pelo insight central ou placar da experiência.</p>
+            <div class="mini-flow" aria-hidden="true">
+              <i></i><i></i><i class="hot"></i><i></i><i></i>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <section id="analise" class="section">
+        <div class="section-heading reveal">
+          <p class="eyebrow">01 · leitura</p>
+          <h2>O que a análise mostra.</h2>
+          <p>
+            Descreva o achado de forma objetiva, conectando base, período,
+            comportamento observado e implicação prática.
+          </p>
+        </div>
+        <div class="metric-grid" id="metricGrid"></div>
+      </section>
+
+      <section id="dados" class="section">
+        <div class="section-heading reveal">
+          <p class="eyebrow">02 · dados</p>
+          <h2>Placar operacional.</h2>
+          <p>Use esta área para cards, tabelas, simuladores ou componentes vivos.</p>
+        </div>
+        <div class="workbench reveal" id="workbench"></div>
+      </section>
+
+      <section id="acoes" class="section">
+        <div class="section-heading reveal">
+          <p class="eyebrow">03 · encaminhamento</p>
+          <h2>Próximas ações.</h2>
+          <p>Transforme a leitura em decisão, prioridade ou plano de cobrança.</p>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
